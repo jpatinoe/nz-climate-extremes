@@ -126,3 +126,12 @@ Coding assistance (GitHub Copilot) was used throughout development. Claude
 was used afterwards to help reorganise the notebooks, adapt this repository
 from the original project, and to draft the simplified report in
 `report/REPORT.md` from the analysis and figures already produced.
+
+## Licence
+
+The code, notebooks and report in this repository are released under the
+[MIT Licence](LICENSE).
+
+The underlying climate data is not included here (see "Getting the data"
+above) and remains subject to the Ministry for the Environment's own terms
+of use as its publisher.
