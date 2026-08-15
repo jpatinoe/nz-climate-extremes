@@ -3,14 +3,14 @@
 A statistical framework for turning 30 sites' worth of daily temperature and
 rainfall records into a location- and season-aware definition of "extreme",
 and for turning that definition into thresholds that can be evaluated on any
-future day without refitting anything.
+future day without re-refitting.
 
-**Start with `report/REPORT.md`** for the full write-up in plain language.
+**Start with `report/REPORT.md`** for the full write-up.
 Everything else in this repository is the working that produced it.
 
 ---
 
-## What this actually does
+## Pipeline
 
 Given daily weather observations at a set of sites, the pipeline:
 
@@ -69,8 +69,7 @@ different conditions.
 
 ## Getting the data
 
-The raw data is not included in this repository — it is roughly 400 MB and
-is published by New Zealand's Ministry for the Environment (MfE) as open
+The raw data is not included in this repository — it is published by New Zealand's Ministry for the Environment (MfE) as open
 data:
 
 - **Daily temperature at 30 sites (1909–2022)**
@@ -114,9 +113,8 @@ in well under a minute each.
 
 ## Background
 
-This project began as a technical exercise for a data analyst job
-application, where the brief was to define extreme weather for an
-operational alert. This repository is a reworked, standalone version of
+This project began as a technical exercise for a job
+application. This repository is a reworked, standalone version of
 that analysis: the modelling — seasonal climatology, extreme value theory,
 declustering — and the code are unchanged, but everything specific to that
 original brief's intended use case has been generalised, so that what's

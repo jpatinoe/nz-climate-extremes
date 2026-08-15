@@ -1,15 +1,13 @@
 # Defining and detecting extreme weather from daily climate data
 
-This report is a plain-language walkthrough of the method in this
+This report is a walkthrough of the method in this
 repository: how to take a long daily record of temperature and rainfall at
 many sites, decide what counts as an extreme observation *for that place
 and that time of year*, and turn that decision into a threshold that can be
 checked against any future day without redoing any of the statistics.
 
-It intentionally stays lighter than a full research write-up. The goal is
-to explain what each notebook does, why each modelling choice was made, and
-what the numbers actually mean — not to be exhaustive. The notebooks
-themselves are the full working; this is the guide to reading them.
+It intentionally stays lighter than a full research write-up. The notebooks
+themselves are the full working; this is only the guide to reading them.
 
 ---
 
@@ -370,7 +368,7 @@ adjustment is applied to the rainfall thresholds.
 
 ---
 
-## 6. Assumptions and limitations, stated plainly
+## 6. Assumptions and limitations
 
 - **The 1 mm wet-day cutoff and the q98 threshold level are conventions,
   not physical constants.** They were chosen because the diagnostics
