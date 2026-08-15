@@ -1,0 +1,34 @@
+### Project data ###
+# Raw datasets, downloaded separately - see README.md
+mfe-daily-temperature-30-sites-state-1909-2022-CSV/
+mfe-daily-rainfall-at-30-sites-state-1960-2022-CSV/
+
+# Intermediate tables rebuilt by notebooks/01_audit.ipynb
+clean_data/
+
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+### IDEs and OS ###
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+site,tier,target_events_per_year,excess_above_q98,observed_days,observed_per_year
+Hamilton (Waikato),Watch,2.0,2.4430729910334366,58,1.9333333333333333
+Hamilton (Waikato),Warning,1.0,10.132537371225805,31,1.0333333333333334
+Hamilton (Waikato),Severe,0.2,23.39331268331413,7,0.23333333333333334
+Christchurch (Canterbury),Watch,2.0,0.0,52,1.7333333333333334
+Christchurch (Canterbury),Warning,1.0,5.587182329779213,25,0.8333333333333334
+Christchurch (Canterbury),Severe,0.2,18.823184452264037,8,0.26666666666666666
+Gore (Southland),Watch,2.0,1.895658928125909,64,2.1333333333333333
+Gore (Southland),Warning,1.0,6.054585209710384,31,1.0333333333333334
+Gore (Southland),Severe,0.2,18.057995935523074,8,0.26666666666666666
+New Plymouth (Taranaki),Watch,2.0,4.218211329907672,60,2.0
+New Plymouth (Taranaki),Warning,1.0,13.914153988206271,35,1.1666666666666667
+New Plymouth (Taranaki),Severe,0.2,40.51921098830223,5,0.16666666666666666
