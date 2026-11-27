@@ -5,7 +5,9 @@ rainfall records into a location- and season-aware definition of "extreme",
 and for turning that definition into thresholds that can be evaluated on any
 future day without re-refitting.
 
-**Start with `report/REPORT.md`** for the full write-up.
+![Extreme-heat threshold curve for Hamilton](report/figures/temp_alert_threshold_hamilton.png)
+
+**Start with [`report/REPORT.md`](report/REPORT.md)** for the full write-up.
 Everything else in this repository is the working that produced it.
 
 ---
@@ -72,10 +74,10 @@ different conditions.
 The raw data is not included in this repository — it is published by New Zealand's Ministry for the Environment (MfE) as open
 data:
 
-- **Daily temperature at 30 sites (1909–2022)**
-- **Daily rainfall at 30 sites (1960–2022)**
+- [**Daily temperature 30 sites, state, 1909–2022**](https://data.mfe.govt.nz/table/115376/)
+- [**Daily rainfall at 30 sites, state, 1960–2022**](https://data.mfe.govt.nz/table/115363/)
 
-Both are available from MfE's environmental data catalogue. Unzip them into
+Download both as CSV from MfE's data service. Unzip them into
 the repository root so that the layout is:
 
 ```
